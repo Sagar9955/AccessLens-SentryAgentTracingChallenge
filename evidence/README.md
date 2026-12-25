@@ -31,4 +31,5 @@ Review the report for anything sensitive before publishing it to a public reposi
 ## Additional live diagnostic evidence
 
 - [Reliability diagnostic summaries](reliability-v02-v03-live.json): the two original live terminal outputs summarized separately from the paired benchmark.
-- [Two-turn conversation diagnostic summary](conversation-v05-live.json): the two live CLI results with shared conversation ID, distinct trace IDs, and expected deny/approve outcomes. Sentry rendered the first turn; verify that both appear in the same Conversations view before publishing that claim.
+- The [two-turn diagnostic](conversation-v05-live.json) records the shared conversation ID and distinct trace IDs. The [conversation transcript](../assets/conversations/employee-e100-production-admin-access-review-2026-12-25.md) shows both requests, evidence and decisions. The [Sentry Conversations list](../assets/screenshots/sentry-conversations.png) shows the matching session.
+- The [E100 timeline](../assets/screenshots/e100-conversation-timeline.png) shows both runs in that session. The [model input detail](../assets/screenshots/e100-conversation-model-input.png) shows the initial admin request and the four outstanding tools.
