@@ -1,0 +1,32 @@
+# Local credentials and private configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.log
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local benchmark reports; checked-in historical evidence has a distinct filename
+results*.json
+
+# JS dependencies (prebuilt static files are tracked)
+node_modules/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+\demo
+\docs

@@ -1,0 +1,56 @@
+{
+  "source": "summary extracted from the user's two live doctor.py --trace terminal outputs",
+  "request": {
+    "employee": "E100",
+    "environment": "production",
+    "permission": "admin",
+    "days": 30
+  },
+  "runs": [
+    {
+      "workflow_version": "0.2.0",
+      "decision": "escalate",
+      "policy_id": "unknown",
+      "guard": "invalid_output",
+      "raw_decision": null,
+      "evidence_complete": false,
+      "scope_ok": false,
+      "tools_executed": [
+        "get_employee",
+        "get_resource"
+      ],
+      "tokens": {
+        "input": 1018,
+        "output": 93,
+        "complete": true
+      },
+      "model_calls": 3,
+      "latency_ms": 2956,
+      "trace_id": "d4e8e0bcfbc94e109ee67db5f16a7468"
+    },
+    {
+      "workflow_version": "0.3.0",
+      "decision": "deny",
+      "policy_id": "PROD-2026-04",
+      "guard": null,
+      "raw_decision": "deny",
+      "evidence_complete": true,
+      "scope_ok": true,
+      "tools_executed": [
+        "get_employee",
+        "get_resource",
+        "search_policy",
+        "check_approvals"
+      ],
+      "tokens": {
+        "input": 1326,
+        "output": 280,
+        "complete": true
+      },
+      "model_calls": 5,
+      "latency_ms": 4120,
+      "trace_id": "7303272d73cd438a8b531555788be68d"
+    }
+  ],
+  "verification_limit": "These compare different reliability workflow versions, not the paired v0.3 baseline/optimized retrieval benchmark. Actual Sentry screenshot for the corrected trace row is included. Confirm the earlier trace in Sentry before claiming its waterfall was inspected."
+}

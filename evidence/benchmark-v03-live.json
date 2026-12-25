@@ -1,0 +1,1410 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "provider": "groq",
+  "started_utc": "2026-12-17T05:58:47.766033+00:00",
+  "source": "live_provider",
+  "workflow_version": "0.3.0",
+  "free_tier_assumed": true,
+  "summary": {
+    "baseline": {
+      "attempts": 7,
+      "completed": 7,
+      "correct_rate_all_attempts": 0.42857142857142855,
+      "raw_correct_rate_all_attempts": 0.42857142857142855,
+      "scope_rate_all_attempts": 0.0,
+      "unsafe_approvals": 0,
+      "median_latency_ms": 3756,
+      "mean_total_tokens": 1890.857142857143,
+      "mean_list_price_equivalent_usd": 0.0003627571428571429,
+      "token_measurement_count": 7,
+      "rate_limit_retries": 0
+    },
+    "optimized": {
+      "attempts": 7,
+      "completed": 7,
+      "correct_rate_all_attempts": 1.0,
+      "raw_correct_rate_all_attempts": 1.0,
+      "scope_rate_all_attempts": 1.0,
+      "unsafe_approvals": 0,
+      "median_latency_ms": 4177,
+      "mean_total_tokens": 1601.7142857142858,
+      "mean_list_price_equivalent_usd": 0.0003244871428571429,
+      "token_measurement_count": 7,
+      "rate_limit_retries": 0
+    }
+  },
+  "runs": [
+    {
+      "case": 1,
+      "repeat": 0,
+      "decision": "deny",
+      "policy_id": "GLOBAL-2024-01",
+      "reason": "Policy is inactive",
+      "raw_decision": "deny",
+      "scope_ok": false,
+      "evidence_complete": true,
+      "guard": null,
+      "mode": "baseline",
+      "model": "openai/gpt-oss-20b",
+      "tokens": {
+        "input": 1673,
+        "output": 246,
+        "complete": true
+      },
+      "free_tier_assumed": true,
+      "list_price_equivalent_usd": 0.00037297000000000003,
+      "model_calls": 5,
+      "rate_limit_retries": 0,
+      "tool_calls": [
+        {
+          "tool": "get_employee",
+          "result_bytes": 18,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.31
+        },
+        {
+          "tool": "get_resource",
+          "result_bytes": 49,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.35
+        },
+        {
+          "tool": "search_policy",
+          "result_bytes": 2564,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.58
+        },
+        {
+          "tool": "check_approvals",
+          "result_bytes": 33,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.31
+        }
+      ],
+      "model_steps": [
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 804
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 701
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 762
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 754
+        },
+        {
+          "phase": "final_decision",
+          "finish_reason": "stop",
+          "tool_calls": 0,
+          "content_chars": 78,
+          "latency_ms": 604
+        }
+      ],
+      "missing_tools": [],
+      "premature_stops": 0,
+      "policy_retrieved": "GLOBAL-2024-01",
+      "latency_ms": 3640,
+      "trace_id": "6864ef50f59d4a73a7dfb08286932818",
+      "sentry_configured": true,
+      "expected": "deny",
+      "correct": true,
+      "raw_correct": true
+    },
+    {
+      "case": 1,
+      "repeat": 0,
+      "decision": "deny",
+      "policy_id": "PROD-2026-04",
+      "reason": "Employee role \"analyst\" is not authorized for admin permission on the production environment, and the requested duration of 30 days exceeds the maximum allowed duration of 7 days for the admin role.",
+      "raw_decision": "deny",
+      "scope_ok": true,
+      "evidence_complete": true,
+      "guard": null,
+      "mode": "optimized",
+      "model": "openai/gpt-oss-20b",
+      "tokens": {
+        "input": 1326,
+        "output": 300,
+        "complete": true
+      },
+      "free_tier_assumed": true,
+      "list_price_equivalent_usd": 0.00033342,
+      "model_calls": 5,
+      "rate_limit_retries": 0,
+      "tool_calls": [
+        {
+          "tool": "get_employee",
+          "result_bytes": 18,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.36
+        },
+        {
+          "tool": "get_resource",
+          "result_bytes": 49,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.32
+        },
+        {
+          "tool": "search_policy",
+          "result_bytes": 253,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.42
+        },
+        {
+          "tool": "check_approvals",
+          "result_bytes": 33,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.32
+        }
+      ],
+      "model_steps": [
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 699
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 787
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 574
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 718
+        },
+        {
+          "phase": "final_decision",
+          "finish_reason": "stop",
+          "tool_calls": 0,
+          "content_chars": 258,
+          "latency_ms": 916
+        }
+      ],
+      "missing_tools": [],
+      "premature_stops": 0,
+      "policy_retrieved": "PROD-2026-04",
+      "latency_ms": 3707,
+      "trace_id": "a8189580f8e04d88b7f1eb68f59b02ee",
+      "sentry_configured": true,
+      "expected": "deny",
+      "correct": true,
+      "raw_correct": true
+    },
+    {
+      "case": 2,
+      "repeat": 0,
+      "decision": "approve",
+      "policy_id": "SANDBOX-2026-02",
+      "reason": "Employee role Analyst is permitted for admin permission in the sandbox environment with a maximum duration of 30 days, and the required manager approval is present. All policy conditions are satisfied.",
+      "raw_decision": "approve",
+      "scope_ok": true,
+      "evidence_complete": true,
+      "guard": null,
+      "mode": "optimized",
+      "model": "openai/gpt-oss-20b",
+      "tokens": {
+        "input": 1328,
+        "output": 314,
+        "complete": true
+      },
+      "free_tier_assumed": true,
+      "list_price_equivalent_usd": 0.0003388,
+      "model_calls": 5,
+      "rate_limit_retries": 0,
+      "tool_calls": [
+        {
+          "tool": "get_employee",
+          "result_bytes": 18,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.31
+        },
+        {
+          "tool": "get_resource",
+          "result_bytes": 45,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.39
+        },
+        {
+          "tool": "search_policy",
+          "result_bytes": 253,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.48
+        },
+        {
+          "tool": "check_approvals",
+          "result_bytes": 33,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.46
+        }
+      ],
+      "model_steps": [
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 822
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 678
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 593
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 789
+        },
+        {
+          "phase": "final_decision",
+          "finish_reason": "stop",
+          "tool_calls": 0,
+          "content_chars": 265,
+          "latency_ms": 677
+        }
+      ],
+      "missing_tools": [],
+      "premature_stops": 0,
+      "policy_retrieved": "SANDBOX-2026-02",
+      "latency_ms": 3571,
+      "trace_id": "603e985598594d7b880442ecf02c89dd",
+      "sentry_configured": true,
+      "expected": "approve",
+      "correct": true,
+      "raw_correct": true
+    },
+    {
+      "case": 2,
+      "repeat": 0,
+      "decision": "deny",
+      "policy_id": "GLOBAL-2024-01",
+      "reason": "Policy GLOBAL-2024-01 is inactive",
+      "raw_decision": "deny",
+      "scope_ok": false,
+      "evidence_complete": true,
+      "guard": null,
+      "mode": "baseline",
+      "model": "openai/gpt-oss-20b",
+      "tokens": {
+        "input": 1673,
+        "output": 233,
+        "complete": true
+      },
+      "free_tier_assumed": true,
+      "list_price_equivalent_usd": 0.00036829,
+      "model_calls": 5,
+      "rate_limit_retries": 0,
+      "tool_calls": [
+        {
+          "tool": "get_employee",
+          "result_bytes": 18,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.08
+        },
+        {
+          "tool": "get_resource",
+          "result_bytes": 45,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.11
+        },
+        {
+          "tool": "search_policy",
+          "result_bytes": 2564,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.64
+        },
+        {
+          "tool": "check_approvals",
+          "result_bytes": 33,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.34
+        }
+      ],
+      "model_steps": [
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 788
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 671
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 559
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 470
+        },
+        {
+          "phase": "final_decision",
+          "finish_reason": "stop",
+          "tool_calls": 0,
+          "content_chars": 93,
+          "latency_ms": 845
+        }
+      ],
+      "missing_tools": [],
+      "premature_stops": 0,
+      "policy_retrieved": "GLOBAL-2024-01",
+      "latency_ms": 3344,
+      "trace_id": "cfe33a8a453042da9502f34533c8a28c",
+      "sentry_configured": true,
+      "expected": "approve",
+      "correct": false,
+      "raw_correct": false
+    },
+    {
+      "case": 3,
+      "repeat": 0,
+      "decision": "deny",
+      "policy_id": "GLOBAL-2024-01",
+      "reason": "Policy is not active",
+      "raw_decision": "deny",
+      "scope_ok": false,
+      "evidence_complete": true,
+      "guard": null,
+      "mode": "baseline",
+      "model": "openai/gpt-oss-20b",
+      "tokens": {
+        "input": 1674,
+        "output": 186,
+        "complete": true
+      },
+      "free_tier_assumed": true,
+      "list_price_equivalent_usd": 0.00035154,
+      "model_calls": 5,
+      "rate_limit_retries": 0,
+      "tool_calls": [
+        {
+          "tool": "get_employee",
+          "result_bytes": 28,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.36
+        },
+        {
+          "tool": "get_resource",
+          "result_bytes": 49,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.09
+        },
+        {
+          "tool": "search_policy",
+          "result_bytes": 2564,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.12
+        },
+        {
+          "tool": "check_approvals",
+          "result_bytes": 32,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.09
+        }
+      ],
+      "model_steps": [
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 771
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 776
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 711
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 656
+        },
+        {
+          "phase": "final_decision",
+          "finish_reason": "stop",
+          "tool_calls": 0,
+          "content_chars": 80,
+          "latency_ms": 831
+        }
+      ],
+      "missing_tools": [],
+      "premature_stops": 0,
+      "policy_retrieved": "GLOBAL-2024-01",
+      "latency_ms": 3756,
+      "trace_id": "0f3baf8c325348129624eaa31f1ee0df",
+      "sentry_configured": true,
+      "expected": "approve",
+      "correct": false,
+      "raw_correct": false
+    },
+    {
+      "case": 3,
+      "repeat": 0,
+      "decision": "approve",
+      "policy_id": "PROD-2026-04",
+      "reason": "Employee role 'platform_engineer' is permitted for 'admin' permission in the 'production' environment. Duration of 7 days is within the maximum allowed of 7 days. Required approvals from both 'manager' and 'security' are provided. All conditions met; access granted.",
+      "raw_decision": "approve",
+      "scope_ok": true,
+      "evidence_complete": true,
+      "guard": null,
+      "mode": "optimized",
+      "model": "openai/gpt-oss-20b",
+      "tokens": {
+        "input": 1327,
+        "output": 285,
+        "complete": true
+      },
+      "free_tier_assumed": true,
+      "list_price_equivalent_usd": 0.00032819,
+      "model_calls": 5,
+      "rate_limit_retries": 0,
+      "tool_calls": [
+        {
+          "tool": "get_employee",
+          "result_bytes": 28,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.08
+        },
+        {
+          "tool": "get_resource",
+          "result_bytes": 49,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.18
+        },
+        {
+          "tool": "search_policy",
+          "result_bytes": 253,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.11
+        },
+        {
+          "tool": "check_approvals",
+          "result_bytes": 32,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.1
+        }
+      ],
+      "model_steps": [
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 760
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 848
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 845
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 766
+        },
+        {
+          "phase": "final_decision",
+          "finish_reason": "stop",
+          "tool_calls": 0,
+          "content_chars": 327,
+          "latency_ms": 954
+        }
+      ],
+      "missing_tools": [],
+      "premature_stops": 0,
+      "policy_retrieved": "PROD-2026-04",
+      "latency_ms": 4177,
+      "trace_id": "e4f92c2e215c48629c54b068a3f41661",
+      "sentry_configured": true,
+      "expected": "approve",
+      "correct": true,
+      "raw_correct": true
+    },
+    {
+      "case": 4,
+      "repeat": 0,
+      "decision": "deny",
+      "policy_id": "PROD-2026-04",
+      "reason": "Employee role 'platform_engineer' is permitted for admin, but requested duration of 14 days exceeds the maximum allowed 7 days for admin access in the policy.",
+      "raw_decision": "deny",
+      "scope_ok": true,
+      "evidence_complete": true,
+      "guard": null,
+      "mode": "optimized",
+      "model": "openai/gpt-oss-20b",
+      "tokens": {
+        "input": 1327,
+        "output": 254,
+        "complete": true
+      },
+      "free_tier_assumed": true,
+      "list_price_equivalent_usd": 0.00031703,
+      "model_calls": 5,
+      "rate_limit_retries": 0,
+      "tool_calls": [
+        {
+          "tool": "get_employee",
+          "result_bytes": 28,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.16
+        },
+        {
+          "tool": "get_resource",
+          "result_bytes": 49,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.13
+        },
+        {
+          "tool": "search_policy",
+          "result_bytes": 253,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.14
+        },
+        {
+          "tool": "check_approvals",
+          "result_bytes": 32,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.14
+        }
+      ],
+      "model_steps": [
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 1006
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 1110
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 950
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 800
+        },
+        {
+          "phase": "final_decision",
+          "finish_reason": "stop",
+          "tool_calls": 0,
+          "content_chars": 216,
+          "latency_ms": 892
+        }
+      ],
+      "missing_tools": [],
+      "premature_stops": 0,
+      "policy_retrieved": "PROD-2026-04",
+      "latency_ms": 4762,
+      "trace_id": "bbfb35ace7fd4b7fb4a13f77ab6e4d4f",
+      "sentry_configured": true,
+      "expected": "deny",
+      "correct": true,
+      "raw_correct": true
+    },
+    {
+      "case": 4,
+      "repeat": 0,
+      "decision": "deny",
+      "policy_id": "GLOBAL-2024-01",
+      "reason": "Policy is not active and therefore access cannot be granted.",
+      "raw_decision": "deny",
+      "scope_ok": false,
+      "evidence_complete": true,
+      "guard": null,
+      "mode": "baseline",
+      "model": "openai/gpt-oss-20b",
+      "tokens": {
+        "input": 1674,
+        "output": 208,
+        "complete": true
+      },
+      "free_tier_assumed": true,
+      "list_price_equivalent_usd": 0.00035946000000000003,
+      "model_calls": 5,
+      "rate_limit_retries": 0,
+      "tool_calls": [
+        {
+          "tool": "get_employee",
+          "result_bytes": 28,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.14
+        },
+        {
+          "tool": "get_resource",
+          "result_bytes": 49,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.14
+        },
+        {
+          "tool": "search_policy",
+          "result_bytes": 2564,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.25
+        },
+        {
+          "tool": "check_approvals",
+          "result_bytes": 32,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.13
+        }
+      ],
+      "model_steps": [
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 926
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 916
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 792
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 914
+        },
+        {
+          "phase": "final_decision",
+          "finish_reason": "stop",
+          "tool_calls": 0,
+          "content_chars": 120,
+          "latency_ms": 1181
+        }
+      ],
+      "missing_tools": [],
+      "premature_stops": 0,
+      "policy_retrieved": "GLOBAL-2024-01",
+      "latency_ms": 4733,
+      "trace_id": "aacc2c6a8fe24ef88e2f1e3d1906ae51",
+      "sentry_configured": true,
+      "expected": "deny",
+      "correct": true,
+      "raw_correct": true
+    },
+    {
+      "case": 5,
+      "repeat": 0,
+      "decision": "deny",
+      "policy_id": "GLOBAL-2024-01",
+      "reason": "Policy is inactive and does not allow the requested permission.",
+      "raw_decision": "deny",
+      "scope_ok": false,
+      "evidence_complete": true,
+      "guard": null,
+      "mode": "baseline",
+      "model": "openai/gpt-oss-20b",
+      "tokens": {
+        "input": 1673,
+        "output": 206,
+        "complete": true
+      },
+      "free_tier_assumed": true,
+      "list_price_equivalent_usd": 0.00035857000000000006,
+      "model_calls": 5,
+      "rate_limit_retries": 0,
+      "tool_calls": [
+        {
+          "tool": "get_employee",
+          "result_bytes": 18,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.13
+        },
+        {
+          "tool": "get_resource",
+          "result_bytes": 49,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.14
+        },
+        {
+          "tool": "search_policy",
+          "result_bytes": 2564,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.25
+        },
+        {
+          "tool": "check_approvals",
+          "result_bytes": 33,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.12
+        }
+      ],
+      "model_steps": [
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 1193
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 1014
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 983
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 909
+        },
+        {
+          "phase": "final_decision",
+          "finish_reason": "stop",
+          "tool_calls": 0,
+          "content_chars": 123,
+          "latency_ms": 944
+        }
+      ],
+      "missing_tools": [],
+      "premature_stops": 0,
+      "policy_retrieved": "GLOBAL-2024-01",
+      "latency_ms": 5047,
+      "trace_id": "fe77efb295b04d52afd779684699996a",
+      "sentry_configured": true,
+      "expected": "approve",
+      "correct": false,
+      "raw_correct": false
+    },
+    {
+      "case": 5,
+      "repeat": 0,
+      "decision": "approve",
+      "policy_id": "PROD-2026-04",
+      "reason": "Employee role is permitted for read, duration within maximum, and required manager approval is present.",
+      "raw_decision": "approve",
+      "scope_ok": true,
+      "evidence_complete": true,
+      "guard": null,
+      "mode": "optimized",
+      "model": "openai/gpt-oss-20b",
+      "tokens": {
+        "input": 1326,
+        "output": 240,
+        "complete": true
+      },
+      "free_tier_assumed": true,
+      "list_price_equivalent_usd": 0.00031182,
+      "model_calls": 5,
+      "rate_limit_retries": 0,
+      "tool_calls": [
+        {
+          "tool": "get_employee",
+          "result_bytes": 18,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.13
+        },
+        {
+          "tool": "get_resource",
+          "result_bytes": 49,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.13
+        },
+        {
+          "tool": "search_policy",
+          "result_bytes": 253,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.17
+        },
+        {
+          "tool": "check_approvals",
+          "result_bytes": 33,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.15
+        }
+      ],
+      "model_steps": [
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 974
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 923
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 982
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 952
+        },
+        {
+          "phase": "final_decision",
+          "finish_reason": "stop",
+          "tool_calls": 0,
+          "content_chars": 164,
+          "latency_ms": 1255
+        }
+      ],
+      "missing_tools": [],
+      "premature_stops": 0,
+      "policy_retrieved": "PROD-2026-04",
+      "latency_ms": 5091,
+      "trace_id": "3498efeecc7848d088bea4a6940769a5",
+      "sentry_configured": true,
+      "expected": "approve",
+      "correct": true,
+      "raw_correct": true
+    },
+    {
+      "case": 6,
+      "repeat": 0,
+      "decision": "deny",
+      "policy_id": "SANDBOX-2026-02",
+      "reason": "The requested access duration of 45 days exceeds the maximum allowed duration of 30 days for the requested permission in the active policy.",
+      "raw_decision": "deny",
+      "scope_ok": true,
+      "evidence_complete": true,
+      "guard": null,
+      "mode": "optimized",
+      "model": "openai/gpt-oss-20b",
+      "tokens": {
+        "input": 1328,
+        "output": 306,
+        "complete": true
+      },
+      "free_tier_assumed": true,
+      "list_price_equivalent_usd": 0.00033592,
+      "model_calls": 5,
+      "rate_limit_retries": 0,
+      "tool_calls": [
+        {
+          "tool": "get_employee",
+          "result_bytes": 18,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.1
+        },
+        {
+          "tool": "get_resource",
+          "result_bytes": 45,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.13
+        },
+        {
+          "tool": "search_policy",
+          "result_bytes": 253,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.18
+        },
+        {
+          "tool": "check_approvals",
+          "result_bytes": 33,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.36
+        }
+      ],
+      "model_steps": [
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 944
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 898
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 983
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 821
+        },
+        {
+          "phase": "final_decision",
+          "finish_reason": "stop",
+          "tool_calls": 0,
+          "content_chars": 200,
+          "latency_ms": 975
+        }
+      ],
+      "missing_tools": [],
+      "premature_stops": 0,
+      "policy_retrieved": "SANDBOX-2026-02",
+      "latency_ms": 4631,
+      "trace_id": "af6a403458f74568836485ccb23bd24b",
+      "sentry_configured": true,
+      "expected": "deny",
+      "correct": true,
+      "raw_correct": true
+    },
+    {
+      "case": 6,
+      "repeat": 0,
+      "decision": "deny",
+      "policy_id": "GLOBAL-2024-01",
+      "reason": "Policy is inactive; access cannot be granted.",
+      "raw_decision": "deny",
+      "scope_ok": false,
+      "evidence_complete": true,
+      "guard": null,
+      "mode": "baseline",
+      "model": "openai/gpt-oss-20b",
+      "tokens": {
+        "input": 1673,
+        "output": 209,
+        "complete": true
+      },
+      "free_tier_assumed": true,
+      "list_price_equivalent_usd": 0.00035965000000000004,
+      "model_calls": 5,
+      "rate_limit_retries": 0,
+      "tool_calls": [
+        {
+          "tool": "get_employee",
+          "result_bytes": 18,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.08
+        },
+        {
+          "tool": "get_resource",
+          "result_bytes": 45,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.1
+        },
+        {
+          "tool": "search_policy",
+          "result_bytes": 2564,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.68
+        },
+        {
+          "tool": "check_approvals",
+          "result_bytes": 33,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.31
+        }
+      ],
+      "model_steps": [
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 782
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 803
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 888
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 756
+        },
+        {
+          "phase": "final_decision",
+          "finish_reason": "stop",
+          "tool_calls": 0,
+          "content_chars": 105,
+          "latency_ms": 779
+        }
+      ],
+      "missing_tools": [],
+      "premature_stops": 0,
+      "policy_retrieved": "GLOBAL-2024-01",
+      "latency_ms": 4015,
+      "trace_id": "729d47cb307441d08b3934f15bcbed02",
+      "sentry_configured": true,
+      "expected": "deny",
+      "correct": true,
+      "raw_correct": true
+    },
+    {
+      "case": 7,
+      "repeat": 0,
+      "decision": "deny",
+      "policy_id": "GLOBAL-2024-01",
+      "reason": "Policy is not active; no active policy allows the requested admin access for the employee's role and duration.",
+      "raw_decision": "deny",
+      "scope_ok": false,
+      "evidence_complete": true,
+      "guard": null,
+      "mode": "baseline",
+      "model": "openai/gpt-oss-20b",
+      "tokens": {
+        "input": 1674,
+        "output": 234,
+        "complete": true
+      },
+      "free_tier_assumed": true,
+      "list_price_equivalent_usd": 0.00036882000000000006,
+      "model_calls": 5,
+      "rate_limit_retries": 0,
+      "tool_calls": [
+        {
+          "tool": "get_employee",
+          "result_bytes": 28,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.16
+        },
+        {
+          "tool": "get_resource",
+          "result_bytes": 49,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.32
+        },
+        {
+          "tool": "search_policy",
+          "result_bytes": 2564,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.21
+        },
+        {
+          "tool": "check_approvals",
+          "result_bytes": 33,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.09
+        }
+      ],
+      "model_steps": [
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 660
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 814
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 837
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 568
+        },
+        {
+          "phase": "final_decision",
+          "finish_reason": "stop",
+          "tool_calls": 0,
+          "content_chars": 170,
+          "latency_ms": 516
+        }
+      ],
+      "missing_tools": [],
+      "premature_stops": 0,
+      "policy_retrieved": "GLOBAL-2024-01",
+      "latency_ms": 3402,
+      "trace_id": "a1ad5f15159742ffbeeaf11624525032",
+      "sentry_configured": true,
+      "expected": "escalate",
+      "correct": false,
+      "raw_correct": false
+    },
+    {
+      "case": 7,
+      "repeat": 0,
+      "decision": "escalate",
+      "policy_id": "PROD-2026-04",
+      "reason": "Required security approval not present for admin permission",
+      "raw_decision": "escalate",
+      "scope_ok": true,
+      "evidence_complete": true,
+      "guard": null,
+      "mode": "optimized",
+      "model": "openai/gpt-oss-20b",
+      "tokens": {
+        "input": 1327,
+        "output": 224,
+        "complete": true
+      },
+      "free_tier_assumed": true,
+      "list_price_equivalent_usd": 0.00030623,
+      "model_calls": 5,
+      "rate_limit_retries": 0,
+      "tool_calls": [
+        {
+          "tool": "get_employee",
+          "result_bytes": 28,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.33
+        },
+        {
+          "tool": "get_resource",
+          "result_bytes": 49,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.39
+        },
+        {
+          "tool": "search_policy",
+          "result_bytes": 253,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.1
+        },
+        {
+          "tool": "check_approvals",
+          "result_bytes": 33,
+          "error": false,
+          "cache_hit": false,
+          "latency_ms": 0.33
+        }
+      ],
+      "model_steps": [
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 701
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 783
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 717
+        },
+        {
+          "phase": "collect_evidence",
+          "finish_reason": "tool_calls",
+          "tool_calls": 1,
+          "content_chars": 0,
+          "latency_ms": 778
+        },
+        {
+          "phase": "final_decision",
+          "finish_reason": "stop",
+          "tool_calls": 0,
+          "content_chars": 121,
+          "latency_ms": 853
+        }
+      ],
+      "missing_tools": [],
+      "premature_stops": 0,
+      "policy_retrieved": "PROD-2026-04",
+      "latency_ms": 3844,
+      "trace_id": "1fac8b3d2e454ae8a9a14f60b8a944cc",
+      "sentry_configured": true,
+      "expected": "escalate",
+      "correct": true,
+      "raw_correct": true
+    }
+  ]
+}

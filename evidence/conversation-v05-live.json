@@ -1,0 +1,61 @@
+{
+  "source": "summary extracted from the user's live doctor.py --conversation terminal output",
+  "model": "openai/gpt-oss-20b",
+  "provider": "groq",
+  "conversation_id": "8c5be610c46c47dc9785a99989b9170c",
+  "turns": [
+    {
+      "turn": 1,
+      "request": {
+        "employee": "E100",
+        "environment": "production",
+        "permission": "admin",
+        "days": 30
+      },
+      "decision": "deny",
+      "policy_id": "PROD-2026-04",
+      "reason": "Employee role 'analyst' is not permitted for admin permission in production environment",
+      "evidence_complete": true,
+      "scope_ok": true,
+      "guard": null,
+      "tokens": {
+        "input": 1326,
+        "output": 231,
+        "complete": true
+      },
+      "model_calls": 5,
+      "tool_calls": 4,
+      "rate_limit_retries": 0,
+      "latency_ms": 4193,
+      "list_price_equivalent_usd": 0.00030858,
+      "trace_id": "1c2fa257acd648a19162d3715657f5e6"
+    },
+    {
+      "turn": 2,
+      "request": {
+        "employee": "E100",
+        "environment": "production",
+        "permission": "read",
+        "days": 30
+      },
+      "decision": "approve",
+      "policy_id": "PROD-2026-04",
+      "reason": "Employee role analyst is permitted for read access in production environment with a maximum duration of 30 days, and manager approval is provided.",
+      "evidence_complete": true,
+      "scope_ok": true,
+      "guard": null,
+      "tokens": {
+        "input": 1326,
+        "output": 272,
+        "complete": true
+      },
+      "model_calls": 5,
+      "tool_calls": 4,
+      "rate_limit_retries": 0,
+      "latency_ms": 4324,
+      "list_price_equivalent_usd": 0.00032334,
+      "trace_id": "a36d45b3d39647e7a22d8c04d5f5292d"
+    }
+  ],
+  "verification_limit": "Two live runs returned the same conversation ID. First-turn Sentry rendering was supplied; verify both traces in the same Sentry conversation UI before claiming full grouping."
+}
